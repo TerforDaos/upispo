@@ -1,0 +1,5 @@
+MaterialID	Name	MaterialType	UnitOfMeasure	PackageQuantity	UnitCost	MinStockLevel	CurrentStock	Description	ImagePath
+1	Глина каолиновая	Сырье	кг	1000.0	15.50	5000.0	12500.0	NULL	NULL
+2	Полевой шпат	Сырье	кг	1000.0	22.30	3000.0	8200.0	NULL	NULL
+3	Глазурь белая	Отделочный материал	кг	50.0	180.00	200.0	450.0	NULL	NULL
+4	Краситель синий	Пигмент	кг	25.0	320.00	100.0	180.0	NULL	NULL

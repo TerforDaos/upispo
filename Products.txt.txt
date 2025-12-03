@@ -1,0 +1,4 @@
+ProductID	Name	ProductType	Description	ImagePath	MinPartnerPrice	PackageSizeL	PackageSizeW	PackageSizeH	WeightWithoutPackage	WeightWithPackage	QualityCertificatePath	StandardNumber	ProductionTimeHours	ProductionCost	WorkshopNumber	WorkersCount
+1	Плитка настенная "Белый глянец" 30x60	Керамическая плитка	Глянцевая белая плитка для ванной комнаты	NULL	850.00	30.0	60.0	5.0	1.2	1.5	NULL	ГОСТ 6141-91	48.0	450.00	1	3
+2	Плитка напольная "Мрамор" 45x45	Керамогранит	Напольная плитка под мрамор повышенной прочности	NULL	1200.00	45.0	45.0	8.0	2.1	2.8	NULL	ГОСТ 6787-2001	72.0	680.00	2	4
+3	Плитка декоративная "Восточный орнамент" 20x20	Декоративная плитка	Ручная работа с восточным орнаментом	NULL	2500.00	20.0	20.0	4.0	0.8	1.0	NULL	СТО 12345678-001	120.0	1500.00	3	2

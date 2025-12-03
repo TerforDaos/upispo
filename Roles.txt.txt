@@ -1,0 +1,5 @@
+RoleID	RoleName	Description
+1	Admin	Полный доступ ко всем функциям системы
+2	Manager	Управление заказами и взаимодействие с партнерами
+3	ProductionWorker	Работник производства
+4	Storekeeper	Складской работник

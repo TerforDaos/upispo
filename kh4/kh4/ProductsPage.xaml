@@ -1,0 +1,63 @@
+﻿<Page x:Class="MosaicSystem.Pages.ProductsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      mc:Ignorable="d" 
+      d:DesignHeight="650" d:DesignWidth="900"
+      FontFamily="Comic Sans MS"
+      Background="#FFFFFF"
+      Title="Управление продукцией">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Каталог продукции" Style="{StaticResource HeaderTextBlockStyle}"/>
+
+        <!-- Таблица с продукцией -->
+        <DataGrid Grid.Row="1" x:Name="ProductsDataGrid" AutoGenerateColumns="False" Margin="0,0,0,15"
+                  SelectionChanged="ProductsDataGrid_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding ProductID}" Width="Auto"/>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding Name}" Width="2*"/>
+                <DataGridTextColumn Header="Тип" Binding="{Binding ProductType}" Width="Auto"/>
+                <DataGridTextColumn Header="Мин. цена для партн." Binding="{Binding MinPartnerPrice, StringFormat=C}" Width="Auto"/>
+                <DataGridTextColumn Header="Размеры (Д×Ш×В)" Binding="{Binding PackageSize}" Width="Auto"/>
+                <DataGridTextColumn Header="Вес (без/с упаковкой)" Binding="{Binding WeightInfo}" Width="Auto"/>
+                <DataGridTextColumn Header="Коэффициент" Binding="{Binding ProductCoefficient}" Width="Auto"/>
+                <DataGridTextColumn Header="Время изготовления (ч)" Binding="{Binding ProductionTimeHours}" Width="Auto"/>
+                <DataGridTextColumn Header="Себестоимость" Binding="{Binding ProductionCost, StringFormat=C}" Width="Auto"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Панель действий -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Orientation="Horizontal">
+                <Button Content="Добавить продукт" Style="{StaticResource ActionBtnStyle}" 
+                        Click="AddProductBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Редактировать" Style="{StaticResource ActionBtnStyle}" 
+                        Click="EditProductBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Удалить" Style="{StaticResource ActionBtnStyle}" 
+                        Click="DeleteProductBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Сертификаты" Style="{StaticResource ActionBtnStyle}" 
+                        Click="CertificatesBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="История цен" Style="{StaticResource ActionBtnStyle}" 
+                        Click="PriceHistoryBtn_Click"/>
+            </StackPanel>
+
+            <Button Grid.Column="2" Content="Производственные задания" Style="{StaticResource ActionBtnStyle}" 
+                    Click="ProductionOrdersBtn_Click"/>
+        </Grid>
+    </Grid>
+</Page>
